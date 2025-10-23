@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+}
+
+header {
+    padding: 2rem 1rem;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+nav {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 1rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    margin-bottom: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.navegador a {
+    text-decoration: none;
+    color: #667eea;
+    font-weight: 600;
+    padding: 0.7rem 1.5rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.navegador:hover {
+    background: #667eea;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+main {
+    padding: 0 20px 20px;
+}
+
+section ol {
+    list-style: none;
+    max-width: 600px;
+    background-color: #2d3748;
+    padding: 20px;
+    margin: 0 auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+li {
+    padding: 18px 20px;
+    margin: 12px 0;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-size: 1.1em;
+    position: relative;
+}
+
+li:nth-child(odd) {
+    background-color: #4a5568;
+    color: #e2e8f0;
+}
+
+li:nth-child(even) {
+    background-color: #f7fafc;
+    color: #2d3748;
+}
+
+.tarea::before {
+    content: "==> ";
+    font-weight: bold;
+    color: #667eea;
+    margin-right: 8px;
+}
+
+.tarea:hover {
+    transform: translateX(10px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+li:nth-child(odd):hover {
+    background-color: #5a6a7f;
+}
+
+li:nth-child(even):hover {
+    background-color: #edf2f7;
+}
+
+li.hecha::after {
+    content: " \\/";
+    font-weight: bold;
+    color: #48bb78;
+    margin-left: 10px;
+    font-size: 1.2em;
+}
+
+li.hecha {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+li.hecha::before {
+    color: #48bb78;
+}
+
+footer {
+    background: rgba(45, 55, 72, 0.95);
+    padding: 2rem;
+    text-align: center;
+    margin-top: 3rem;
+    border-top: 3px solid #667eea;
+    box-shadow: 0 -4px 15px rgba(0, 0, 0, 0.2);
+}
+
+footer p {
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    margin: 0;
+    font-weight: 500;
+}

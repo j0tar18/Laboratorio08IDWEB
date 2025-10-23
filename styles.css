@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    line-height: 1.8;
+    color: #2c3e50;
+    background: #f4f1ea;
+    min-height: 100vh;
+}
+
+header {
+    background:#8b4513;
+    padding: 2.5rem 1rem;
+    border-bottom: 4px solid #654321;
+}
+
+h1 {
+    text-align: center;
+    color: #f4f1ea;
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+nav {
+    background: #fff;
+    padding: 0;
+    margin: 0;
+    border-bottom: 3px solid #8b4513;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    flex-wrap: wrap;
+}
+
+nav li {
+    border-right: 1px solid #ddd;
+}
+
+nav li:last-child {
+    border-right: none;
+}
+
+nav a {
+    text-decoration: none;
+    color: #654321;
+    font-weight: 500;
+    padding: 1rem 2rem;
+    display: block;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    background: #8b4513;
+    color: #f4f1ea;
+}
+
+main {
+    max-width: 800px;
+    margin: 3rem auto;
+    background: #fff;
+    padding: 3rem 4rem;
+    border: 1px solid #ddd;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+p {
+    margin-bottom: 1.5rem;
+    font-size: 1.15rem;
+    text-align: justify;
+    color: #444;
+}
+
+p::first-line {
+    font-weight: bold;
+}
+
+p::first-letter {
+    font-size: 3em;
+    font-family: "Old English Text MT", "Goudy Old Style", serif;
+    float: left;
+    line-height: 0.5;
+    margin-right: 8px;
+    color: darkred;
+}
+
+::selection {
+    background: yellow;
+    color: red;
+}
+
+.servicios {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 2.5rem 0;
+    padding: 1.5rem;
+    background: #f9f9f9;
+    border-top: 3px solid #8b4513;
+    border-bottom: 3px solid #8b4513;
+    color: #654321;
+}
+
+.servicios::before {
+    content: "---> ";
+    color: blue;
+}
+
+.servicios::after {
+    content: " <---";
+    color: green;
+}
+
+footer {
+    background: #2c3e50;
+    padding: 2rem;
+    text-align: center;
+    margin-top: 3rem;
+    border-top: 4px solid #8b4513;
+}
+
+footer p {
+    color: #f4f1ea;
+    font-size: 0.9rem;
+    margin: 0;
+    letter-spacing: 1px;
+}
